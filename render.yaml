@@ -1,0 +1,10 @@
+# Render Blueprint — deploys this site as a free static site on Render's CDN.
+# Docs: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    runtime: static
+    name: ibrahim-firdowsa
+    branch: main
+    buildCommand: "" # no build step — plain HTML5 / CSS3 / vanilla JS
+    staticPublishPath: . # repo root contains index.html + gallery.html + assets/
+    autoDeploy: true # every push to main redeploys automatically
