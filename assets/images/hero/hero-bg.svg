@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Romantic sunset sky with floating hearts">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.55" y2="1">
+      <stop offset="0" stop-color="#1C1222"/>
+      <stop offset="0.55" stop-color="#3A1B2C"/>
+      <stop offset="1" stop-color="#702D4B"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.44" r="0.55">
+      <stop offset="0" stop-color="#F5A6C8" stop-opacity="0.8"/>
+      <stop offset="0.45" stop-color="#E85D83" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#E85D83" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E7C58A" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#E7C58A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F5A6C8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#F5A6C8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <!-- Warm light pools -->
+  <ellipse cx="800" cy="400" rx="640" ry="400" fill="url(#sun)"/>
+  <ellipse cx="1300" cy="170" rx="320" ry="250" fill="url(#goldGlow)" opacity="0.75"/>
+  <ellipse cx="220" cy="640" rx="340" ry="260" fill="url(#pinkGlow)" opacity="0.7"/>
+
+  <!-- Rolling hills -->
+  <path d="M0 716 C 260 638, 520 700, 760 666 C 1040 628, 1300 700, 1600 644 L1600 900 L0 900 Z" fill="#170F20" opacity="0.92"/>
+  <path d="M0 792 C 300 732, 620 798, 900 758 C 1180 720, 1420 788, 1600 754 L1600 900 L0 900 Z" fill="#100B16"/>
+
+  <!-- Floating hearts -->
+  <g fill="#F5A6C8">
+    <path transform="translate(300 286) scale(1.6)" d="M0,14 C-16,-4 -34,-14 -34,-34 C-34,-50 -22,-60 -10,-52 C-4,-47 0,-41 0,-33 C0,-41 4,-47 10,-52 C22,-60 34,-50 34,-34 C34,-14 16,-4 0,14 Z" opacity="0.55"/>
+    <path transform="translate(1330 330) scale(1.1)" d="M0,14 C-16,-4 -34,-14 -34,-34 C-34,-50 -22,-60 -10,-52 C-4,-47 0,-41 0,-33 C0,-41 4,-47 10,-52 C22,-60 34,-50 34,-34 C34,-14 16,-4 0,14 Z" opacity="0.4"/>
+    <path transform="translate(1120 560) scale(0.85)" d="M0,14 C-16,-4 -34,-14 -34,-34 C-34,-50 -22,-60 -10,-52 C-4,-47 0,-41 0,-33 C0,-41 4,-47 10,-52 C22,-60 34,-50 34,-34 C34,-14 16,-4 0,14 Z" fill="#E7C58A" opacity="0.45"/>
+    <path transform="translate(430 540) scale(0.75)" d="M0,14 C-16,-4 -34,-14 -34,-34 C-34,-50 -22,-60 -10,-52 C-4,-47 0,-41 0,-33 C0,-41 4,-47 10,-52 C22,-60 34,-50 34,-34 C34,-14 16,-4 0,14 Z" opacity="0.35"/>
+  </g>
+
+  <!-- Bokeh / star dust -->
+  <g fill="#FFF8FC">
+    <circle cx="150" cy="140" r="4" opacity="0.5"/>
+    <circle cx="420" cy="90" r="3" opacity="0.4"/>
+    <circle cx="640" cy="180" r="2.5" opacity="0.35"/>
+    <circle cx="980" cy="120" r="4" opacity="0.45"/>
+    <circle cx="1180" cy="240" r="3" opacity="0.4"/>
+    <circle cx="1480" cy="420" r="3.5" opacity="0.35"/>
+    <circle cx="240" cy="430" r="3" opacity="0.35"/>
+    <circle cx="760" cy="300" r="2.5" opacity="0.3"/>
+    <circle cx="1420" cy="120" r="2.5" opacity="0.5"/>
+    <circle cx="90" cy="560" r="3.5" opacity="0.3"/>
+  </g>
+
+  <!-- Soft vignette -->
+  <rect width="1600" height="900" fill="none"/>
+  <rect width="1600" height="900" fill="#100B16" opacity="0.14"/>
+</svg>

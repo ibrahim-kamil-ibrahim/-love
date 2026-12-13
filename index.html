@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="A little world created with all my love, just for you. — Ibrahim ❤️ Firdowsa" />
+  <meta name="theme-color" content="#100B16" />
+  <title>Ibrahim ❤️ Firdowsa — To The Most Beautiful Part Of My Life</title>
+
+  <!-- Favicon: inline heart so no request is ever missing -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E❤️%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Playfair Display (headings), Poppins (body), Cormorant Garamond (quotes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <!-- Ambient canvas: floating hearts + glowing particles -->
+  <canvas id="ambient-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- ======================= HEADER ======================= -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Ibrahim and Firdowsa — home">
+        Ibrahim <span class="brand-heart">❤️</span> Firdowsa
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Open menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#letter" class="nav-link">Love Letter</a>
+        <a href="#story" class="nav-link">Our Story</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="#why" class="nav-link">Why You</a>
+        <a href="#future" class="nav-link">Future</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================= 1. HERO ======================= -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <div class="hero-bg" id="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-heart" aria-hidden="true">
+          <span class="hero-heart-glow"></span>
+          <span class="hero-heart-core">❤</span>
+        </div>
+
+        <p class="hero-eyebrow hero-anim" style="--delay: .1s">Ibrahim ❤️ Firdowsa</p>
+
+        <h1 class="hero-title hero-anim" style="--delay: .3s">
+          To The Most Beautiful Part&nbsp;Of My Life.
+        </h1>
+
+        <p class="hero-subtitle hero-anim" style="--delay: .6s">
+          A little world created with all my love, just for you.
+        </p>
+
+        <div class="hero-cta hero-anim" style="--delay: .9s">
+          <a href="#letter" class="btn btn-primary">Discover Our Love Story</a>
+          <a href="gallery.html" class="btn btn-ghost">Private Gallery</a>
+        </div>
+      </div>
+
+      <a href="#letter" class="scroll-hint hero-anim" style="--delay: 1.3s" aria-label="Scroll to the love letter">
+        <span class="scroll-hint-mouse" aria-hidden="true"><span></span></span>
+        <span class="scroll-hint-text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ======================= 2. LOVE LETTER ======================= -->
+    <section class="section letter-section" id="letter" aria-labelledby="letter-heading">
+      <div class="section-glow section-glow-rose" aria-hidden="true"></div>
+
+      <div class="container narrow">
+        <p class="section-eyebrow" data-reveal>Sealed with love</p>
+        <h2 class="section-title" id="letter-heading" data-reveal>My Love Letter</h2>
+
+        <!-- Envelope: click the seal to open -->
+        <div class="envelope" id="envelope" data-reveal>
+          <div class="envelope-body">
+            <div class="envelope-flap" aria-hidden="true"></div>
+            <div class="envelope-paper-edge" aria-hidden="true"></div>
+
+            <div class="envelope-front">
+              <p class="envelope-to">For my Firdowsa,</p>
+              <p class="envelope-hint">A letter I have carried in my heart for a long time.</p>
+              <button type="button" class="btn btn-primary" id="open-letter-btn">
+                ✉️ Open my letter
+              </button>
+            </div>
+          </div>
+
+          <!-- The letter itself -->
+          <article class="letter-paper" id="letter-paper" aria-hidden="true">
+            <header class="letter-paper-head">
+              <span class="letter-date">Written from my heart — always</span>
+            </header>
+
+            <p class="letter-salutation">My dearest Firdowsa,</p>
+
+            <p>
+              I have begun this letter a hundred times in my heart before I ever
+              wrote a single word. How do you tell someone that they became the
+              quiet joy behind every ordinary day?
+            </p>
+
+            <p>
+              Since you came into my life, you are the first thought of my
+              mornings and the last warmth of my nights. When something
+              beautiful happens, you are the person I want to tell first. When
+              the day is heavy, it is your name in my heart that makes it
+              lighter. I think of you constantly — in every song, in every
+              sunset, in every small moment that would mean nothing if I could
+              not share it with you.
+            </p>
+
+            <p>
+              You are so special to me, Firdowsa. Your kindness, your smile,
+              the way you care — you make the world softer just by being in it.
+              Loving you is the most natural thing I have ever done, and
+              choosing you is a decision I would make again in every lifetime.
+            </p>
+
+            <p>
+              I dream about our future often. I dream of a peaceful home filled
+              with laughter, of mornings spent together, of supporting each
+              other through difficult days and celebrating the beautiful ones.
+              I want to make you happy in a thousand small ways, every single
+              day — and I want to build a life with you that is calm, kind, and
+              full of love.
+            </p>
+
+            <p>
+              I may not always find the perfect words to explain what I feel,
+              but I hope this little world shows you how much you mean to me.
+              Every section, every heart, every line was written for you.
+            </p>
+
+            <p class="letter-closing">
+              With all my love,<br />
+              <span class="letter-signature">Ibrahim ❤️</span>
+            </p>
+
+            <button type="button" class="letter-fold-btn" id="close-letter-btn">
+              Fold the letter back
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 3. OUR LOVE STORY ======================= -->
+    <section class="section story-section" id="story" aria-labelledby="story-heading">
+      <div class="container">
+        <p class="section-eyebrow" data-reveal>Chapter by chapter</p>
+        <h2 class="section-title" id="story-heading" data-reveal>Our Love Story</h2>
+        <p class="section-lead" data-reveal>
+          A cinematic timeline of us — the beginning, the moments that made us,
+          the storms we walked through, and the future we are building.
+        </p>
+
+        <!-- Timeline: dates are placeholders — edit the text whenever you like -->
+        <ol class="timeline" id="timeline">
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-marker" aria-hidden="true"><span>❤</span></div>
+            <div class="timeline-card glass">
+              <time class="timeline-date" datetime="2025-01-01">The Day Our Story Began — [add your date]</time>
+              <h3 class="timeline-title">The Beginning</h3>
+              <p>
+                Two hearts met, and an ordinary day became the first page of
+                the most important story of my life. I did not know it yet, but
+                I had just met the person I would think about every day after.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-marker" aria-hidden="true"><span>✨</span></div>
+            <div class="timeline-card glass">
+              <time class="timeline-date" datetime="2025-03-01">A Season of Smiles — [add your date]</time>
+              <h3 class="timeline-title">Special Moments</h3>
+              <p>
+                Long conversations that made the hours disappear, laughter that
+                echoed, and quiet moments that said more than words ever could.
+                Each one became a memory I keep carefully in my heart.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-marker" aria-hidden="true"><span>🌸</span></div>
+            <div class="timeline-card glass">
+              <time class="timeline-date" datetime="2025-06-01">Growing Closer — [add your date]</time>
+              <h3 class="timeline-title">Beautiful Memories</h3>
+              <p>
+                Day by day, we learned each other — dreams, fears, hopes. Our
+                story stopped being something that happened to us and became
+                something we were building together, on purpose.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-marker" aria-hidden="true"><span>🌧</span></div>
+            <div class="timeline-card glass">
+              <time class="timeline-date" datetime="2025-09-01">Stronger Together — [add your date]</time>
+              <h3 class="timeline-title">Challenges We Overcame</h3>
+              <p>
+                Not every day was easy. There were storms and silences and
+                distance — but we faced them together, and every challenge we
+                survived only proved how real our love is.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-marker" aria-hidden="true"><span>🌅</span></div>
+            <div class="timeline-card glass">
+              <time class="timeline-date" datetime="2026-01-01">Today &amp; Always</time>
+              <h3 class="timeline-title">Our Dreams for the Future</h3>
+              <p>
+                This is not where our story ends — it is where it begins to
+                bloom. A peaceful home, shared dreams, and a love that grows
+                deeper with every passing year.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ======================= 4. PRIVATE GALLERY TEASER ======================= -->
+    <section class="section gallery-teaser" id="gallery-teaser" aria-labelledby="gallery-teaser-heading">
+      <div class="container">
+        <div class="teaser-card glass" data-reveal>
+          <div class="teaser-icon" aria-hidden="true">🔐</div>
+          <div class="teaser-copy">
+            <h2 class="section-title" id="gallery-teaser-heading">Our Private Memories ❤️</h2>
+            <p class="section-lead">
+              A collection of moments made beautiful by love. This gallery is
+              kept behind a little secret code — because some memories are
+              only for us.
+            </p>
+            <a href="gallery.html" class="btn btn-primary">Enter the Private Gallery</a>
+            <p class="teaser-note">Demo code: <code>FIRDOWSA2026</code></p>
+          </div>
+          <div class="teaser-preview" aria-hidden="true">
+            <span class="teaser-photo teaser-photo-1"></span>
+            <span class="teaser-photo teaser-photo-2"></span>
+            <span class="teaser-photo teaser-photo-3"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 5. WHY I LOVE YOU ======================= -->
+    <section class="section why-section" id="why" aria-labelledby="why-heading">
+      <div class="container">
+        <p class="section-eyebrow" data-reveal>Reasons — and there are so many</p>
+        <h2 class="section-title" id="why-heading" data-reveal>Why I Love You</h2>
+        <p class="section-lead" data-reveal>
+          Turn each card — every one of them is true. (Tap on mobile.)
+        </p>
+
+        <div class="reason-grid" id="reason-grid">
+          <!-- Card 1 -->
+          <div class="reason-card" data-reveal tabindex="0" role="button" aria-label="Flip card: Your beautiful heart">
+            <div class="reason-card-inner">
+              <div class="reason-face reason-front">
+                <span class="reason-icon" aria-hidden="true">💖</span>
+                <h3>Your Beautiful Heart</h3>
+                <span class="reason-flip-hint">flip →</span>
+              </div>
+              <div class="reason-face reason-back">
+                <p>
+                  Kindness looks beautiful on you. The way you feel for others,
+                  the care you give so quietly — your heart is the most
+                  beautiful thing I have ever known.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="reason-card" data-reveal tabindex="0" role="button" aria-label="Flip card: Your smile">
+            <div class="reason-card-inner">
+              <div class="reason-face reason-front">
+                <span class="reason-icon" aria-hidden="true">😊</span>
+                <h3>Your Smile</h3>
+                <span class="reason-flip-hint">flip →</span>
+              </div>
+              <div class="reason-face reason-back">
+                <p>
+                  Your smile can change the entire shape of my day. I have
+                  collected every version of it — the shy one, the loud one,
+                  the one that starts with your eyes.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="reason-card" data-reveal tabindex="0" role="button" aria-label="Flip card: Your kindness">
+            <div class="reason-card-inner">
+              <div class="reason-face reason-front">
+                <span class="reason-icon" aria-hidden="true">🌷</span>
+                <h3>Your Kindness</h3>
+                <span class="reason-flip-hint">flip →</span>
+              </div>
+              <div class="reason-face reason-back">
+                <p>
+                  You are gentle in a world that is often not. The patience in
+                  your voice, the warmth in your words — kindness like yours is
+                  rare, and I get to call it mine.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="reason-card" data-reveal tabindex="0" role="button" aria-label="Flip card: Your presence in my life">
+            <div class="reason-card-inner">
+              <div class="reason-face reason-front">
+                <span class="reason-icon" aria-hidden="true">🌙</span>
+                <h3>Your Presence</h3>
+                <span class="reason-flip-hint">flip →</span>
+              </div>
+              <div class="reason-face reason-back">
+                <p>
+                  Before you, I did not know how loud the silence could be.
+                  Now your presence is my favourite sound — steady, safe, and
+                  home.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="reason-card" data-reveal tabindex="0" role="button" aria-label="Flip card: The happiness you bring me">
+            <div class="reason-card-inner">
+              <div class="reason-face reason-front">
+                <span class="reason-icon" aria-hidden="true">☀️</span>
+                <h3>The Happiness You Bring</h3>
+                <span class="reason-flip-hint">flip →</span>
+              </div>
+              <div class="reason-face reason-back">
+                <p>
+                  You turned ordinary days into celebrations. A message from
+                  you, a call, a single word — and suddenly everything is
+                  lighter, brighter, better.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="reason-card" data-reveal tabindex="0" role="button" aria-label="Flip card: The future I dream of with you">
+            <div class="reason-card-inner">
+              <div class="reason-face reason-front">
+                <span class="reason-icon" aria-hidden="true">🏡</span>
+                <h3>The Future I Dream Of</h3>
+                <span class="reason-flip-hint">flip →</span>
+              </div>
+              <div class="reason-face reason-back">
+                <p>
+                  Every plan I make quietly includes you. A home, a life, a
+                  love that ages well — the future I want is simply a future
+                  with you in it.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 6. OUR FUTURE ======================= -->
+    <section class="section future-section" id="future" aria-labelledby="future-heading">
+      <div class="future-bg" aria-hidden="true"></div>
+      <div class="container">
+        <p class="section-eyebrow gold" data-reveal>The life I am building</p>
+        <h2 class="section-title" id="future-heading" data-reveal>
+          Every Dream I Have Includes You.
+        </h2>
+
+        <div class="future-grid">
+          <article class="future-item glass" data-reveal>
+            <span class="future-icon" aria-hidden="true">🌱</span>
+            <h3>Growing Together</h3>
+            <p>Not apart, not side by side quietly — together, always evolving into better versions of us.</p>
+          </article>
+
+          <article class="future-item glass" data-reveal>
+            <span class="future-icon" aria-hidden="true">🤝</span>
+            <h3>Supporting Each Other</h3>
+            <p>Your dreams become mine to protect, and mine are safer because you believe in them.</p>
+          </article>
+
+          <article class="future-item glass" data-reveal>
+            <span class="future-icon" aria-hidden="true">🏠</span>
+            <h3>Building a Peaceful Home</h3>
+            <p>A home filled with calm, laughter, soft light, and the kind of love you can feel the moment you walk in.</p>
+          </article>
+
+          <article class="future-item glass" data-reveal>
+            <span class="future-icon" aria-hidden="true">🥂</span>
+            <h3>Sharing Happiness</h3>
+            <p>Small wins and huge celebrations — every joy doubles the moment it is shared with you.</p>
+          </article>
+
+          <article class="future-item glass" data-reveal>
+            <span class="future-icon" aria-hidden="true">📸</span>
+            <h3>Creating Unforgettable Memories</h3>
+            <p>Places we will go, songs we will claim as ours, and a gallery of moments only we will understand.</p>
+          </article>
+
+          <article class="future-item glass" data-reveal>
+            <span class="future-icon" aria-hidden="true">🍂</span>
+            <h3>Through Every Season</h3>
+            <p>Hand in hand through difficult days and beautiful ones alike — staying, choosing, loving.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= 7. FINAL LOVE MESSAGE ======================= -->
+    <section class="section final-section" id="final" aria-labelledby="final-heading">
+      <div class="final-heart" aria-hidden="true">
+        <span class="final-heart-core">❤</span>
+        <span class="final-heart-ring"></span>
+        <span class="final-heart-ring ring-2"></span>
+      </div>
+
+      <div class="container narrow">
+        <h2 class="section-title sr-only" id="final-heading">A final message</h2>
+
+        <blockquote class="final-message" data-reveal>
+          <p>
+            Firdowsa, you are not just someone I love. You are someone I want
+            to build my future with. Every beautiful dream I have carries a
+            little piece of you. I may not always find the perfect words to
+            explain my feelings, but I hope this little world shows you how
+            much you mean to me.
+          </p>
+          <footer class="final-signature">
+            With all my love,<br />
+            <span>Ibrahim ❤️</span>
+          </footer>
+        </blockquote>
+
+        <div class="final-cta" data-reveal>
+          <a href="gallery.html" class="btn btn-primary">See Our Private Memories</a>
+          <a href="#home" class="btn btn-ghost">Back to the Beginning</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Ibrahim ❤️ Firdowsa</p>
+      <p class="footer-note">Made with all my love — for Firdowsa, always.</p>
+      <p class="footer-copy">© <span id="current-year">2026</span> · A private little world of love.</p>
+    </div>
+  </footer>
+
+  <!-- ======================= MUSIC CONTROLS ======================= -->
+  <div class="music-controls" id="music-controls" data-state="idle">
+    <button
+      type="button"
+      class="music-toggle"
+      id="music-toggle"
+      aria-label="Play romantic background music"
+      title="Play music"
+    >
+      <svg class="icon-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <path fill="currentColor" d="M8 5v14l11-7z" />
+      </svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <path fill="currentColor" d="M6 5h4v14H6zm8 0h4v14h-4z" />
+      </svg>
+    </button>
+
+    <div class="music-panel">
+      <span class="music-label">Romantic music</span>
+      <input
+        type="range"
+        id="music-volume"
+        class="music-volume"
+        min="0"
+        max="100"
+        value="70"
+        aria-label="Music volume"
+      />
+    </div>
+
+    <!-- Shown only if assets/music/romantic.mp3 is missing -->
+    <div class="music-missing" id="music-missing" hidden>
+      Music file not added yet — add <code>assets/music/romantic.mp3</code> to enable it.
+    </div>
+  </div>
+
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/music.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

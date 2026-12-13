@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dark romantic backdrop with hearts and a golden glow">
+  <defs>
+    <linearGradient id="bg" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#100B16"/>
+      <stop offset="0.5" stop-color="#1C1222"/>
+      <stop offset="1" stop-color="#3A1B2C"/>
+    </linearGradient>
+    <radialGradient id="center" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#702D4B" stop-opacity="0.75"/>
+      <stop offset="0.6" stop-color="#702D4B" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#702D4B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gold" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E7C58A" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#E7C58A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <ellipse cx="800" cy="420" rx="760" ry="520" fill="url(#center)"/>
+  <ellipse cx="1240" cy="230" rx="300" ry="240" fill="url(#gold)" opacity="0.7"/>
+  <ellipse cx="300" cy="760" rx="330" ry="260" fill="url(#gold)" opacity="0.35"/>
+
+  <!-- Drifting hearts -->
+  <g fill="#F5A6C8">
+    <path transform="translate(250 300) scale(1.4)" d="M0,14 C-16,-4 -34,-14 -34,-34 C-34,-50 -22,-60 -10,-52 C-4,-47 0,-41 0,-33 C0,-41 4,-47 10,-52 C22,-60 34,-50 34,-34 C34,-14 16,-4 0,14 Z" opacity="0.35"/>
+    <path transform="translate(1350 620) scale(1.7)" d="M0,14 C-16,-4 -34,-14 -34,-34 C-34,-50 -22,-60 -10,-52 C-4,-47 0,-41 0,-33 C0,-41 4,-47 10,-52 C22,-60 34,-50 34,-34 C34,-14 16,-4 0,14 Z" opacity="0.3"/>
+    <path transform="translate(1160 240) scale(0.9)" d="M0,14 C-16,-4 -34,-14 -34,-34 C-34,-50 -22,-60 -10,-52 C-4,-47 0,-41 0,-33 C0,-41 4,-47 10,-52 C22,-60 34,-50 34,-34 C34,-14 16,-4 0,14 Z" fill="#E7C58A" opacity="0.4"/>
+    <path transform="translate(470 760) scale(1.05)" d="M0,14 C-16,-4 -34,-14 -34,-34 C-34,-50 -22,-60 -10,-52 C-4,-47 0,-41 0,-33 C0,-41 4,-47 10,-52 C22,-60 34,-50 34,-34 C34,-14 16,-4 0,14 Z" opacity="0.32"/>
+    <path transform="translate(840 840) scale(0.8)" d="M0,14 C-16,-4 -34,-14 -34,-34 C-34,-50 -22,-60 -10,-52 C-4,-47 0,-41 0,-33 C0,-41 4,-47 10,-52 C22,-60 34,-50 34,-34 C34,-14 16,-4 0,14 Z" fill="#E85D83" opacity="0.4"/>
+  </g>
+
+  <!-- Star dust -->
+  <g fill="#FFF8FC">
+    <circle cx="180" cy="160" r="3.5" opacity="0.45"/>
+    <circle cx="520" cy="120" r="2.5" opacity="0.35"/>
+    <circle cx="900" cy="200" r="3" opacity="0.35"/>
+    <circle cx="1440" cy="140" r="3.5" opacity="0.45"/>
+    <circle cx="1500" cy="480" r="2.5" opacity="0.35"/>
+    <circle cx="120" cy="520" r="3" opacity="0.35"/>
+    <circle cx="640" cy="620" r="2.5" opacity="0.3"/>
+    <circle cx="1060" cy="760" r="3" opacity="0.3"/>
+  </g>
+
+  <!-- Gentle vignette -->
+  <rect width="1600" height="1000" fill="#0B0710" opacity="0.2"/>
+</svg>

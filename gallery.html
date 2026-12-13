@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Our Private Memories — a collection of moments made beautiful by love." />
+  <meta name="theme-color" content="#100B16" />
+  <title>Our Private Memories ❤️ — Ibrahim &amp; Firdowsa</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E❤️%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/gallery.css" />
+</head>
+<body class="gallery-page">
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <canvas id="ambient-canvas" class="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- ======================= HEADER ======================= -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Ibrahim and Firdowsa — home">
+        Ibrahim <span class="brand-heart">❤️</span> Firdowsa
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Open menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html#home" class="nav-link">Home</a>
+        <a href="index.html#letter" class="nav-link">Love Letter</a>
+        <a href="index.html#story" class="nav-link">Our Story</a>
+        <a href="gallery.html" class="nav-link is-active">Gallery</a>
+        <a href="index.html#why" class="nav-link">Why You</a>
+        <a href="index.html#future" class="nav-link">Future</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================= GATE (secret code) ======================= -->
+    <!--
+      NOTE (honest by design): this is a client-side code gate for a
+      frontend-only website. It is a gentle "closed door", not real
+      security — anyone can view the page source. It exists to make the
+      moment of opening feel special, nothing more.
+    -->
+    <section class="gallery-gate" id="gallery-gate" aria-labelledby="gate-heading">
+      <div class="gate-bg" aria-hidden="true"></div>
+
+      <div class="gate-card glass" data-reveal>
+        <div class="gate-lock" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="4" y="10.5" width="16" height="10.5" rx="2.4" />
+            <path d="M8 10.5V7.6a4 4 0 0 1 8 0v2.9" />
+            <circle cx="12" cy="15.6" r="1.4" fill="currentColor" stroke="none" />
+          </svg>
+        </div>
+
+        <p class="section-eyebrow">Only for your eyes</p>
+        <h1 class="section-title" id="gate-heading">Our Private Memories ❤️</h1>
+        <p class="section-lead">
+          A collection of moments made beautiful by love.
+        </p>
+
+        <form class="gate-form" id="gate-form" novalidate>
+          <label class="sr-only" for="gate-code">Secret code</label>
+          <input
+            type="password"
+            id="gate-code"
+            class="gate-input"
+            placeholder="Enter the secret code"
+            autocomplete="off"
+            spellcheck="false"
+            aria-describedby="gate-message"
+          />
+          <button type="submit" class="btn btn-primary gate-unlock" id="gate-unlock-btn">
+            🔓 Unlock
+          </button>
+          <p class="gate-message" id="gate-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="gate-hint">Demo code: <code>FIRDOWSA2026</code></p>
+      </div>
+    </section>
+
+    <!-- ======================= GALLERY ======================= -->
+    <section class="gallery-shell" id="gallery-shell" aria-labelledby="gallery-heading" hidden>
+      <div class="container">
+        <header class="gallery-head">
+          <div>
+            <p class="section-eyebrow">Unlocked with love</p>
+            <h1 class="section-title" id="gallery-heading">Our Private Memories ❤️</h1>
+            <p class="section-lead">
+              A collection of moments made beautiful by love.
+            </p>
+          </div>
+
+          <div class="gallery-head-actions">
+            <button type="button" class="btn btn-ghost btn-small" id="gallery-lock-btn">
+              🔒 Lock gallery
+            </button>
+          </div>
+        </header>
+
+        <!-- Category filters -->
+        <div class="gallery-filters" id="gallery-filters" role="tablist" aria-label="Gallery categories">
+          <button type="button" class="filter-btn is-active" data-category="all" role="tab" aria-selected="true">
+            All Memories
+          </button>
+          <button type="button" class="filter-btn" data-category="favorite" role="tab" aria-selected="false">
+            My Favorite Moments
+          </button>
+          <button type="button" class="filter-btn" data-category="beautiful" role="tab" aria-selected="false">
+            Beautiful Memories
+          </button>
+          <button type="button" class="filter-btn" data-category="special" role="tab" aria-selected="false">
+            Special Moments
+          </button>
+        </div>
+
+        <!-- Slideshow control -->
+        <div class="gallery-toolbar">
+          <p class="gallery-count" id="gallery-count" aria-live="polite"></p>
+          <button type="button" class="btn btn-ghost btn-small" id="slideshow-start">
+            ▶ Start slideshow
+          </button>
+        </div>
+
+        <!-- The grid (masonry via CSS columns) -->
+        <div class="gallery-grid" id="gallery-grid"></div>
+
+        <p class="gallery-empty" id="gallery-empty" hidden>
+          No memories in this category yet — add some in
+          <code>assets/js/gallery.js</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================= FULLSCREEN VIEWER ======================= -->
+    <div
+      class="viewer"
+      id="viewer"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Image viewer"
+      hidden
+    >
+      <div class="viewer-backdrop" id="viewer-backdrop"></div>
+
+      <button type="button" class="viewer-btn viewer-close" id="viewer-close" aria-label="Close viewer">
+        ✕
+      </button>
+
+      <button type="button" class="viewer-btn viewer-prev" id="viewer-prev" aria-label="Previous image">
+        ‹
+      </button>
+
+      <figure class="viewer-stage">
+        <div class="viewer-image-wrap" id="viewer-image-wrap">
+          <img id="viewer-image" class="viewer-image" alt="" />
+          <video
+            id="viewer-video"
+            class="viewer-video"
+            controls
+            playsinline
+            preload="metadata"
+            hidden
+          ></video>
+        </div>
+        <figcaption class="viewer-caption">
+          <span class="viewer-title" id="viewer-title"></span>
+          <span class="viewer-description" id="viewer-description"></span>
+        </figcaption>
+      </figure>
+
+      <button type="button" class="viewer-btn viewer-next" id="viewer-next" aria-label="Next image">
+        ›
+      </button>
+
+      <div class="viewer-toolbar">
+        <span class="viewer-counter" id="viewer-counter">1 / 1</span>
+
+        <button type="button" class="viewer-tool" id="viewer-zoom" aria-label="Toggle zoom" title="Zoom (Z)">
+          🔍
+        </button>
+
+        <button type="button" class="viewer-tool" id="viewer-slideshow" aria-label="Toggle slideshow" title="Slideshow (Space)">
+          <span class="slideshow-icon">▶</span>
+        </button>
+      </div>
+
+      <p class="viewer-hint" aria-hidden="true">
+        ← → navigate · Z zoom · Space slideshow · Esc close
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Ibrahim ❤️ Firdowsa</p>
+      <p class="footer-note">Made with all my love — for Firdowsa, always.</p>
+      <p class="footer-copy">© <span id="current-year">2026</span> · A private little world of love.</p>
+    </div>
+  </footer>
+
+  <!-- ======================= MUSIC CONTROLS ======================= -->
+  <div class="music-controls" id="music-controls" data-state="idle">
+    <button
+      type="button"
+      class="music-toggle"
+      id="music-toggle"
+      aria-label="Play romantic background music"
+      title="Play music"
+    >
+      <svg class="icon-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <path fill="currentColor" d="M8 5v14l11-7z" />
+      </svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <path fill="currentColor" d="M6 5h4v14H6zm8 0h4v14h-4z" />
+      </svg>
+    </button>
+
+    <div class="music-panel">
+      <span class="music-label">Romantic music</span>
+      <input
+        type="range"
+        id="music-volume"
+        class="music-volume"
+        min="0"
+        max="100"
+        value="70"
+        aria-label="Music volume"
+      />
+    </div>
+
+    <div class="music-missing" id="music-missing" hidden>
+      Music file not added yet — add <code>assets/music/romantic.mp3</code> to enable it.
+    </div>
+  </div>
+
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/music.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Golden sunrise horizon symbolising the future">
+  <defs>
+    <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C1222"/>
+      <stop offset="0.55" stop-color="#4A2438"/>
+      <stop offset="0.82" stop-color="#8E3A60"/>
+      <stop offset="1" stop-color="#E7C58A"/>
+    </linearGradient>
+    <radialGradient id="sunCore" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF8FC" stop-opacity="0.95"/>
+      <stop offset="0.35" stop-color="#E7C58A" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#E7C58A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F5A6C8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#F5A6C8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#dawn)"/>
+
+  <!-- Rising sun on the horizon -->
+  <ellipse cx="800" cy="792" rx="520" ry="330" fill="url(#halo)"/>
+  <circle cx="800" cy="792" r="180" fill="url(#sunCore)"/>
+
+  <!-- Horizon lines -->
+  <path d="M0 800 C 320 776, 640 812, 960 790 C 1240 772, 1440 806, 1600 788 L1600 900 L0 900 Z" fill="#100B16" opacity="0.85"/>
+  <path d="M0 856 C 380 836, 760 866, 1140 848 C 1380 836, 1500 858, 1600 848 L1600 900 L0 900 Z" fill="#0B0710"/>
+
+  <!-- Light rays -->
+  <g stroke="#E7C58A" stroke-width="2" opacity="0.25">
+    <line x1="800" y1="760" x2="520" y2="330"/>
+    <line x1="800" y1="760" x2="700" y2="280"/>
+    <line x1="800" y1="760" x2="920" y2="280"/>
+    <line x1="800" y1="760" x2="1110" y2="350"/>
+  </g>
+
+  <!-- Two small hearts rising together -->
+  <g fill="#F5A6C8">
+    <path transform="translate(742 470) scale(1.15)" d="M0,14 C-16,-4 -34,-14 -34,-34 C-34,-50 -22,-60 -10,-52 C-4,-47 0,-41 0,-33 C0,-41 4,-47 10,-52 C22,-60 34,-50 34,-34 C34,-14 16,-4 0,14 Z" opacity="0.75"/>
+    <path transform="translate(872 508) scale(0.85)" d="M0,14 C-16,-4 -34,-14 -34,-34 C-34,-50 -22,-60 -10,-52 C-4,-47 0,-41 0,-33 C0,-41 4,-47 10,-52 C22,-60 34,-50 34,-34 C34,-14 16,-4 0,14 Z" fill="#E7C58A" opacity="0.8"/>
+  </g>
+
+  <!-- Sparkles -->
+  <g fill="#FFF8FC">
+    <circle cx="300" cy="240" r="3" opacity="0.5"/>
+    <circle cx="1240" cy="200" r="3.5" opacity="0.5"/>
+    <circle cx="1420" cy="420" r="2.5" opacity="0.4"/>
+    <circle cx="180" cy="480" r="2.5" opacity="0.4"/>
+    <circle cx="1040" cy="360" r="2.5" opacity="0.35"/>
+    <circle cx="540" cy="320" r="2.5" opacity="0.35"/>
+  </g>
+</svg>
