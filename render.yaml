@@ -1,10 +1,17 @@
-# Render Blueprint — deploys this site as a free static site on Render's CDN.
+# Render Blueprint — deploys this site + visitor analytics admin on Render's free Web Service.
 # Docs: https://render.com/docs/blueprint-spec
 services:
   - type: web
-    runtime: static
+    runtime: node
     name: ibrahim-firdowsa
+    plan: free
     branch: main
-    buildCommand: "" # no build step — plain HTML5 / CSS3 / vanilla JS
-    staticPublishPath: . # repo root contains index.html + gallery.html + assets/
-    autoDeploy: true # every push to main redeploys automatically
+    buildCommand: ""
+    startCommand: "npm start"
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: ADMIN_PASSWORD
+        value: FIRDOWSA-ADMIN-2026
+      - key: SESSION_SECRET
+        generateValue: true
